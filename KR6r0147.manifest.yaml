@@ -1,0 +1,83 @@
+canonical_identifier: bkk:krp/KR6r0147/v1
+canonical_location: https://kanripo.org/bkk/KR6r0147/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 護法論
+  identifiers:
+    alt_id:
+    - T52n2114
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T52/T52n2114.xml
+    old_id: T52n2114
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0147_000.yaml, hash: 'sha256:9ca3aa405cea42eba7c6df9866a9966940274ad125dbdbb6f135e4cfb035ab76'}
+  - {seq: 1, filename: KR6r0147_001.yaml, hash: 'sha256:048b31ba8b2dcfe98c9bff8d21715c2bd86240c266a763c10dd87fc635b3c19d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0147_000.markers.yaml, hash: 'sha256:a3d61e5ddd936729c538d34a2267aac2eaac9dffce834d7615cb49efd9c3ae87'}
+  - {seq: 1, role: markers, filename: assets/KR6r0147_001.markers.yaml, hash: 'sha256:2979d384e55d6fe6b3f6c5b619769172b30273dfe964788894e8bc98ee14831c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6r0147_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 重刻護法論題辭
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0147_T_000-mulu-2
+    span:
+    - front
+    - 842
+    - 842
+  label: 護法論元序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0147_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 12793
+  label: 護法論
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0147_T_001-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 護法論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0147_T_001-mulu-2
+    span:
+    - body
+    - 12354
+    - 12354
+  label: 護法論後序
+  type: mulu
+  level: 1
+hash: sha256:1ca0013eaf153dcb049e649af1346059623dba3e7ba43507b2831826a52029d6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
